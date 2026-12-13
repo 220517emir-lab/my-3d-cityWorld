@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Liberty 3D WebGL — Open World Sandbox</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="hud">
+        <h1>Liberty 3D • WebGL</h1>
+        <div class="stat">Статус: <b id="ui-mode">Пешком</b></div>
+        <div class="stat">Скорость: <b id="ui-speed">0</b> км/ч</div>
+        <div class="stat">Баланс: <b id="ui-money" class="green">$2,500</b></div>
+        <div class="stat">FPS: <b id="ui-fps">60</b></div>
+        <div id="wanted"><span class="off">★★★★★</span></div>
+    </div>
+
+    <div id="panel-right">
+        <button id="btn-time">Время: День / Закат / Ночь</button>
+        <button id="btn-gfx">Графика: K52F Оптимальная</button>
+        <button id="btn-cam">Камера: От 3-го лица</button>
+        <button id="btn-clear">Снять розыск ($500)</button>
+    </div>
+
+    <div id="controls">
+        <kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> Движение / Руль &nbsp;•&nbsp;
+        <kbd>F</kbd> Сесть / Выйти из авто &nbsp;•&nbsp;
+        <kbd>Space</kbd> Ускорение / Ручник &nbsp;•&nbsp;
+        <kbd>Мышь</kbd> Обзор камеры
+    </div>
+
+    <div id="minimap-wrap"><canvas id="minimap" width="170" height="170"></canvas></div>
+    <div id="alert">КОНТРАКТ ВЫПОЛНЕН +$1,000</div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>
